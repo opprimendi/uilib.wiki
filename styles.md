@@ -4,10 +4,12 @@
 
 Сам стиль представляет собой список из параметров. Такого типа
 
+```
 style[styleKey] = styleValue;
 style[background] = @backgroundTexture;
 style[width] = 100px;
 style[height] = 100%;
+```
 
 На старте приложения собираются загруженные стили из файловой системы и также забитые кодом и обрабатываются
 Значения типа 100px, 100%, @backgroundTexture преобразуются в элементы. К примеру:
@@ -17,24 +19,29 @@ style[height] = 100%;
 
 Стили могут наследоваться от других стилей. Если мы имеем стиль например:
 
+```
 BaseButtonStyle
 {
     background=@baseButtonBackgroundTexture
-    width=50px;
-    height=20px;
+    width=50px
+    height=20px
 }
+```
 
 Мы же хотим сделать кнопку которая будет как стандартная своими размером и другими свойствами но с другой текстурой. Тогда мы создаем стиль GameStartButton и наследуем его от BaseButtonStyle
 
+```style
 GameStartButtonStyle extends BaseButtonStyle
 {
     background=@gameStartButtonBackgroundTexture
     //Остальные свойства ширина и высота будут взяты с базового стиля
 }
+```
 
 Также для комплексных стилей мы можем задавать под-стили или композитные стили.
 Предполагаем что есть окно настроек в нем есть текстовое поле и кнопки сохранить, отмена, и крестик в углу закрыть.
 
+```style
 GameSettingsWindowStyle
 {
     @saveButton.background=@baseButtonBackgroundTexture
@@ -45,6 +52,7 @@ GameSettingsWindowStyle
     @exitButton=BaseButtonStyle
     //суб-компоненту с id exitButton будет задан стиль BaseButtonStyle
 }
+```
 
 P.S Композитные стили нужны лишь для удобства в некоторых случаях но понятно во что они могут вырасти, в огромные не контролируемые структуры из сотен под-элементов. Поэтому возможно стоит только визуально держать композитный стиль но под-стили генерировать в отдельные стили на этапе компиляции
 
