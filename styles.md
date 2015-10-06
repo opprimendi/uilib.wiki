@@ -64,3 +64,10 @@ background - как SpriteRenderable т.е статичный спрайт и st
 Пример: https://gist.github.com/gNikro/b067742f3e81ed76f116
 
 Примерный класс стайла который используется сейчас в displayList движке: https://gist.github.com/gNikro/cba77bd96ce38389b043
+
+Разворот стиля
+![Разворот стиля](http://cdn.joxi.ru/media/cache/preview/uploads/prod/2014/04/12/c25/730/d9a68360bfbc70cd7597f4baf5bf1e2deed8d547.png)
+
+Эксплорер стилей
+![Эксплорер стилей](http://cdn.joxi.ru/media/cache/preview/uploads/prod/2014/04/14/a68/649/ff61bf459e8c6785fcb65cdb0e342a4e2df6878b.png)
+
